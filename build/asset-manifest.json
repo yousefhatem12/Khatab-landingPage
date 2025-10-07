@@ -1,0 +1,38 @@
+{
+  "files": {
+    "main.css": "/static/css/main.98c290bf.css",
+    "main.js": "/static/js/main.d91a007d.js",
+    "static/media/category-commercial.svg": "/static/media/category-commercial.39901a1d6a43d6216a1da2c7c51fa67a.svg",
+    "static/media/control-everything.svg": "/static/media/control-everything.4db33e05ec441f43f638eef723c2a008.svg",
+    "static/media/Hero-framemain.svg": "/static/media/Hero-framemain.52a39c700aba92d0d18710eec430d78d.svg",
+    "static/media/needphoto.png": "/static/media/needphoto.a5524a1ec7b014635ca6.png",
+    "static/media/khatab-logo.svg": "/static/media/khatab-logo.17f6c42cb2eb3ae842ad90cfcab6939f.svg",
+    "static/media/sell-unlimited.svg": "/static/media/sell-unlimited.beac3f36100b2e2b8dfecaa2f31f56e0.svg",
+    "static/media/Instagram.svg": "/static/media/Instagram.0dd66574b11ba69c67e7e990e75f9ff5.svg",
+    "static/media/fi-rr-time-twenty-four.svg": "/static/media/fi-rr-time-twenty-four.8a115d040648080dfd7625aa3df55118.svg",
+    "static/media/quiz-alt-1.svg": "/static/media/quiz-alt-1.356d82702d606dc9e12217af08c11f9d.svg",
+    "static/media/make-your-website-icon.svg": "/static/media/make-your-website-icon.404271c65c5e1b62a548aed73669631a.svg",
+    "static/media/call-icon.svg": "/static/media/call-icon.b855e2256124bfd458ad093255e65e15.svg",
+    "static/media/fi-rr-pulse.svg": "/static/media/fi-rr-pulse.841f26c365a915a3281716277575fb06.svg",
+    "static/media/addlogo.svg": "/static/media/addlogo.46317be1835c134d2f0c7c8aed43e989.svg",
+    "static/media/twitter.svg": "/static/media/twitter.30ee760a7d40dec2bd34b3c7a38629db.svg",
+    "static/media/controlejustifiy.svg": "/static/media/controlejustifiy.34c41e07329956df9767ab978f913766.svg",
+    "static/media/notification.svg": "/static/media/notification.f915cd9958de1dabbd828abb874a8987.svg",
+    "static/media/deigndevice.svg": "/static/media/deigndevice.d25249b6dcdb58f62c3907413f8127b0.svg",
+    "static/media/icon_domain_easily.svg": "/static/media/icon_domain_easily.2fef21b59cc0e07623fa32351d743230.svg",
+    "static/media/linked-in.svg": "/static/media/linked-in.4b73a5d08824464b1e989bace3e779a4.svg",
+    "static/media/setting-payment.svg": "/static/media/setting-payment.d7c46631d95b03ca0c18a5b143ac257c.svg",
+    "static/media/location-icon.svg": "/static/media/location-icon.a7f8775ea4148a8bb8040556b5aabfff.svg",
+    "static/media/addproduct.svg": "/static/media/addproduct.b76fdf1b2217307653c4406168e1376e.svg",
+    "static/media/onlinenow.svg": "/static/media/onlinenow.9fc5c8fc2021cd36746c7599c1d63f4a.svg",
+    "static/media/Facebook.svg": "/static/media/Facebook.753f59a8f54aacfae082b8013cdd6cff.svg",
+    "static/media/pencustomize.svg": "/static/media/pencustomize.3a018cb181b0eabd95be5b4932f9f603.svg",
+    "index.html": "/index.html",
+    "main.98c290bf.css.map": "/static/css/main.98c290bf.css.map",
+    "main.d91a007d.js.map": "/static/js/main.d91a007d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.98c290bf.css",
+    "static/js/main.d91a007d.js"
+  ]
+}
